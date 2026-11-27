@@ -20,7 +20,6 @@ in
     rn.flyscrape
     rn.linehash
     rn.mulch
-    rn.repo-updater
     rn.seeds
     rn.pi-coding-agent
     rn.pi-coding-agent.pi
