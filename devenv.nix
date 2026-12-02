@@ -3,7 +3,9 @@
 let
   system = pkgs.stdenv.hostPlatform.system;
   mv = inputs.multiverse.multiverse.${system}.at "d5cc6833999746cffdfe0598f7bc801a57b887a9";
-  rn = inputs.roger-navelsaker.nixpkgs.${system};
+  # Store-index fakes expose `.out` as a string; devenv needs a set. Aliases (.pi, .cc, ...) live on `.original`.
+  fix = p: p // { out = p; };
+  rn = lib.mapAttrs (_: fix) inputs.roger-navelsaker.nixpkgs.${system};
 in
 {
   packages = [
@@ -22,13 +24,13 @@ in
     rn.mulch
     rn.seeds
     rn.pi-coding-agent
-    rn.pi-coding-agent.pi
+    rn.pi-coding-agent.original.pi
     rn.antigravity
-    rn.antigravity.agy
+    rn.antigravity.original.agy
     rn.claude-code
-    rn.claude-code.cc
+    rn.claude-code.original.cc
     rn.codex
-    rn.codex.cod
+    rn.codex.original.cod
     rn.cloudflare-cli
   ];
 
