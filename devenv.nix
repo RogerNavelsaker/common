@@ -1,4 +1,4 @@
-{ pkgs, lib, inputs ? {}, ... }:
+{ config, pkgs, lib, inputs ? {}, ... }:
 
 let
   system = pkgs.stdenv.hostPlatform.system;
@@ -40,7 +40,16 @@ in
 
   env.REPOS_ROOT = lib.mkDefault "/workspace";
 
+  # Explicit compiler env: `cc` is a devenv script alias, so resolve gcc by store path instead.
+  env.CC = lib.mkDefault "${pkgs.gcc}/bin/gcc";
+  env.CXX = lib.mkDefault "${pkgs.gcc}/bin/g++";
+  env.CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_LINKER = lib.mkDefault "${pkgs.gcc}/bin/gcc";
+
+  # stdenv's cc-wrapper setup hook exports CC=gcc / CXX=g++ after `env` is applied,
+  # so re-export the resolved values here.
   enterShell = ''
+    export CC=${lib.escapeShellArg config.env.CC}
+    export CXX=${lib.escapeShellArg config.env.CXX}
     export PATH="$REPOS_ROOT/scripts/main:$REPOS_ROOT/scripts:$PATH"
   '';
 }
