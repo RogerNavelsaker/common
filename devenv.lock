@@ -50,11 +50,11 @@
     },
     "roger-navelsaker": {
       "locked": {
-        "lastModified": 1796212959,
-        "narHash": "sha256-r2ajh4W9oFO1E/fDTldKOW9CateF2pM1pHaikKAcg/4=",
+        "lastModified": 1796388408,
+        "narHash": "sha256-NLqsljId5yJDwKcr+8YeYvmlzf97a7fhLvsCECRHiQ4=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkgs",
-        "rev": "a89ce5cb11a98b4083d7987aeb83712b265c2922",
+        "rev": "4b0b4781ee0c5d63b0ce4976a63798364836be95",
         "type": "github"
       },
       "original": {
