@@ -3,11 +3,11 @@
     "devenv": {
       "locked": {
         "dir": "src/modules",
-        "lastModified": 1795629944,
-        "narHash": "sha256-MfUX+nSipdBfmftV263GW4VP0mcAGssHVw+/bjsFGhY=",
+        "lastModified": 1796228890,
+        "narHash": "sha256-faUKt1h9YsgD297YVubEONouvopJa2JgtNjb4YBsAh8=",
         "owner": "cachix",
         "repo": "devenv",
-        "rev": "1670921a17418f3657b823a488d074821338e0fe",
+        "rev": "a025877b8bdbb50e5c372a91414f8351ad35e442",
         "type": "github"
       },
       "original": {
@@ -19,11 +19,11 @@
     },
     "multiverse": {
       "locked": {
-        "lastModified": 1795624153,
-        "narHash": "sha256-lLXuXL4Us1X26gOSCV5S4dKT7KXsbzEVrNv0VNFrrIE=",
+        "lastModified": 1796363139,
+        "narHash": "sha256-KeWjz830XYrX5y/p2mGfqN2ntgPzhizi7FDpKh9RFGs=",
         "owner": "fzakaria",
         "repo": "nixpkgs-multiverse",
-        "rev": "aef007415062953fe09eb989570186c3f9c2d8b5",
+        "rev": "93e8c9194b492ad752de92f9f32fc364e051db65",
         "type": "github"
       },
       "original": {
@@ -50,11 +50,11 @@
     },
     "roger-navelsaker": {
       "locked": {
-        "lastModified": 1796388408,
-        "narHash": "sha256-NLqsljId5yJDwKcr+8YeYvmlzf97a7fhLvsCECRHiQ4=",
+        "lastModified": 1796419225,
+        "narHash": "sha256-+gtDMgsGXDPwattnlbmyH5/+MKHshOw4ztDZoEr2v0c=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkgs",
-        "rev": "4b0b4781ee0c5d63b0ce4976a63798364836be95",
+        "rev": "ab4a8402b7ffce59bcdc9181d4b04a95a954cdc6",
         "type": "github"
       },
       "original": {
