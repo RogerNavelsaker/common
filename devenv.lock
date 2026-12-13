@@ -51,7 +51,7 @@
     "roger-navelsaker": {
       "locked": {
         "lastModified": 1796459053,
-        "narHash": "sha256-vdSt/vrNfrZbxobF32Or6NDuys+7dIkXmtRV9VYJEGk=",
+        "narHash": "sha256-s85nZyF+SMePT4j01/XqjjMpJsNjkzQxk/kA6l9wNGU=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkgs",
         "rev": "fd42cc1e83921a4c8fad03b1879271e0b2e646e3",
