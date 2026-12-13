@@ -26,7 +26,7 @@ in
     rn.claude-code
     rn.codex
     rn.cloudflare-cli
-  ];
+    rn.grist-cli
 
   scripts = {
     dx.exec = ''exec direnv exec "$PWD" "$@"'';
