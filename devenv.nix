@@ -4,7 +4,11 @@ let
   system = pkgs.stdenv.hostPlatform.system;
   mv = inputs.multiverse.multiverse.${system}.at "d5cc6833999746cffdfe0598f7bc801a57b887a9";
   rn = inputs.roger-navelsaker.nixpkgs.${system};
-  gristCli = lib.optionals (system == "x86_64-linux") [ rn.grist-cli ];
+  gristCli = lib.optionals (system == "x86_64-linux") [
+    rn.grist-cli
+    rn.hevy-cli
+    rn.strava-cli
+  ];
 in
 {
   packages = [
