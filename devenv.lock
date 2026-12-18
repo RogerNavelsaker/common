@@ -37,11 +37,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797584716,
-        "narHash": "sha256-LCGznnRgyC29/5qeKqjXARC7JqTSLvw8nLyDelT/c+I=",
+        "lastModified": 1797588895,
+        "narHash": "sha256-qNXF2Lh3KJACGJcvG1lR0Vmg/WH6AH4ihvzjcNU4imE=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-gh-ops",
-        "rev": "1837af3593c66aa70fa6a5d7194f8c25899e95b5",
+        "rev": "07bf16d773cd862f3eea4bf6dd7f0a15e24e04c0",
         "type": "github"
       },
       "original": {
@@ -186,11 +186,11 @@
         "nixpkg-strava-cli": "nixpkg-strava-cli"
       },
       "locked": {
-        "lastModified": 1797585112,
-        "narHash": "sha256-q7ls/2fCBUjiOv0EZJUesqAMflJpiOz/W1vQcu1Znk8=",
+        "lastModified": 1797589711,
+        "narHash": "sha256-nIkrROBlNAPc3oBbqR7i164eLW9m+5LiOChV1SuaarA=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkgs",
-        "rev": "fb1996de7dfa4694dd3b012ebcc971ab25ed91c9",
+        "rev": "bf2c79ceae3811e62f43d863d87a78170bc93130",
         "type": "github"
       },
       "original": {
