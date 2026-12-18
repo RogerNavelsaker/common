@@ -31,6 +31,7 @@ in
     rn.claude-code
     rn.codex
     rn.cloudflare-cli
+    rn.gh-ops
   ] ++ gristCli;
 
   scripts = {
