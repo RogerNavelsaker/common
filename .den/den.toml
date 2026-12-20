@@ -1,6 +1,7 @@
-[inputs]
-rn = "github:RogerNavelsaker/nixpkgs"
-
-packages = ["rn:gh-ops", "rn:wt-ops", "rn:orca-ops", "bun", "git", "gh", "jq", "ripgrep"]
+packages = ["rn:gh-ops", "rn:wt-ops", "rn:orca-ops", "bun", "git", "gh", "jq", "ripgrep", "worktrunk", "rn:browser-cli", "rn:canopy", "rn:flyscrape", "rn:linehash", "rn:mulch", "rn:seeds", "rn:pi-coding-agent", "rn:antigravity", "rn:claude-code", "rn:codex", "rn:cloudflare-cli", "rn:grist-cli", "rn:hevy-cli", "rn:strava-cli"]
 substituters = ["https://rogernavelsaker.cachix.org"]
 trusted_public_keys = ["rogernavelsaker.cachix.org-1:n1DtzMNhA9Rz4Kg3xlXOi/KceULu8VrMbs9WXyMFQNQ="]
+
+[inputs]
+rn = "github:RogerNavelsaker/nixpkgs"
+mv = "github:fzakaria/nixpkgs-multiverse"
