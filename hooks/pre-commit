@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+blocked=$(git diff --cached --name-only --diff-filter=ACM | grep -E '(^|/)\.(seeds/lock|mulch/\.lock|env(\.local)?)$|(^|/)(test-results|\.wrangler)/' || true)
+if [[ -n "$blocked" ]]; then
+  printf 'Blocked staged transient or generated paths:\n%s\n' "$blocked" >&2
+  exit 1
+fi
+
+common_dir=$(git rev-parse --git-common-dir)
+repo_hook="$common_dir/hooks/pre-commit"
+if [[ -x "$repo_hook" ]]; then
+  exec "$repo_hook" "$@"
+fi
