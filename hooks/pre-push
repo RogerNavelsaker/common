@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+branch=$(git symbolic-ref --quiet --short HEAD || true)
+if [[ -n "$branch" && "$branch" != main && "$branch" != master ]]; then
+  printf '%s\n' 'Orca worker reminder: open or update your PR, stop background services and dev servers, and close extra terminal or browser tabs before reporting worker_done.' >&2
+fi
+
+common_dir=$(git rev-parse --git-common-dir)
+repo_hook="$common_dir/hooks/pre-push"
+if [[ -x "$repo_hook" ]]; then
+  exec "$repo_hook" "$@"
+fi
